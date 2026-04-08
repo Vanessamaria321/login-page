@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=MedievalSharp&display=swap" rel="stylesheet">
+<link rel="shortcut icon" href="senha-de-login.png" type="image/x-icon">
+    <title>Login Page</title>
+</head>
+<body>
+    
+    <main>
+       
+        <div>
+               
+                <form action="cadastro.php" method="post">
+                    <!-- Campos do formulário -->
+                    <h1>Login</h1>
+                    
+                    <div class="email">
+                       
+                         <label for="email">
+                            <input type="email" id="email" name="email" required placeholder="Digite seu email">
+                        </label>
+                          <span class="material-symbols-outlined">person</span>
+                        
+                    </div>
+                     <div class="password">
+                       
+                        <label for="password">
+                            
+                             <input type="password" id="password" name="password" required min="5" max="8"  placeholder="Digite sua senha">
+                        </label>
+                          <span class="material-symbols-outlined">lock</span>
+                     </div>
+                    <div class="remember-forgot">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Lembrar-me</label>
+            
+                <a href="#">Esqueci minha senha</a>
+            </div>
+            
+       
+                <button type="submit">Login</button>
+                 <div class="register">
+                <p>Não tem uma conta? <a href="cadastro.php">Cadastre-se</a></p>
+             </div>
+                  </form>
+            </div>   
+            
+       
+        
+    </main>
+</body>
+</html>
